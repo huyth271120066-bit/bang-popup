@@ -1,0 +1,8 @@
+titleStr = Lưu ý
+strContent = <color=#8FD8FF>FILE ĐƯỢC HOÀN THÀNH BỞI</color>\n<b>TÂN AOV</b>\n\n• Kênh Telegram:https : <color=#FFD98A><b>t.me/lhuyminh2711</b></color>\n• TikTok: <color=#00E676><b>TÂN AOV</b></color>\n• Admin: <color=#29B6F6><b>@minhhuy271120</b></color>\n\n<color=#FFD700><b>★ CHÚC MN CHƠI VUI VẺ ★</b></color>
+confirmStr = Đóng
+cancelStr = ĐÓNG
+hasCancelBtn = true
+isShowCloseBtn = true
+onConfirm = nil
+onCancel = nil
